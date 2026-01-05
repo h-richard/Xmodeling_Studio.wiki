@@ -7,12 +7,12 @@ The "DSL Developers" package carries the necessary dependencies : [Eclipse IDE D
 All versions are available at this link : [Eclipse IDE downloads page](https://www.eclipse.org/downloads/)<br>
 Note that you will need EMF and later Xtext as dependencies if you start from a fresh Eclipse installation.
 
-## 3. Get Xmodeling Studio's plugin
+## 2. Get Xmodeling Studio's plugin
 Download the .jar plugin from the Xmodeling Studio's GitHub repository.<br>
 Then, place it in the dropins/plugins/ folder of your Eclipse installation. Create it if it doesn't exist.<br>
 Restart Eclipse before proceeding.
 
-## 4. Using the plugin
+## 3. Using the plugin
 Create a new Ecore modeling project. The projet and the metamodel must have the same name (the first letter can be uppercase or lowercase regardless).<br>
 Here is an example with a project "MyDSL" and a metamodel "myDSL".<br>
 <img width="222" height="189" alt="wiki1" src="https://github.com/user-attachments/assets/da6f0080-20f0-4b41-a754-2a7691266f30" />
