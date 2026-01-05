@@ -5,10 +5,10 @@ This documentation explains step-by-step how to use the Xmodeling Studio's trans
 Get preferably the latest version of Eclipse IDE.<br>
 The "DSL Developers" package carries the necessary dependencies : [Eclipse IDE DSL package](https://www.eclipse.org/downloads/packages/release/2025-12/r/eclipse-ide-java-and-dsl-developers)<br>
 All versions are available at this link : [Eclipse IDE downloads page](https://www.eclipse.org/downloads/)<br>
-Note that you will need EMF and later Xtext as dependencies if you start from a fresh Eclipse installation.
+By default, EMF and Xtext are included in Eclipse IDE for Java and DSL Developers. If the version you're using doesn't, install EMF (Eclipse Modeling Framework) and Xtext (Xtext SDK and Xtend SDK)
 
 ## 2. Get Xmodeling Studio's plugin
-Download the .jar plugin from the Xmodeling Studio's GitHub repository.<br>
+Download the [.jar plugin](https://github.com/h-richard/Xmodeling_Studio/blob/main/XmodelingPlugIn_1.0.0.1.jar) from the Xmodeling Studio's GitHub repository.<br>
 Then, place it in the dropins/plugins/ folder of your Eclipse installation. Create it if it doesn't exist.<br>
 Restart Eclipse before proceeding.
 
