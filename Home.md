@@ -22,8 +22,7 @@ Here is an example with a project "PDL".<br>
 Create your metamodel, then annotate the metaclasses.<br>
 Use "Xmod_main" for the root class, "Xmod_exec" for executable classes (classes that call business operations) and "Xmod_elem" for identifiable classes (classes that need an ID in the model).<br>
 In this example, we make the model of a Process containing Activities which represent business operations. Process is the root class, Activity is an executable class (as it needs to call business operations) and both need to be identifiable.<br>
-<img width="465" height="190" alt="image" src="https://github.com/user-attachments/assets/6fdfbde5-346b-48ea-a3bb-dcae1c4bb1c0" />
-
+<img width="465" height="295" alt="image" src="https://github.com/user-attachments/assets/0e60deec-42cf-4ce8-a950-efd605211c4e" />
 
 Right-click the _.ecore_ file of the metamodel (here, _PDL.ecore_) and click on "Xmodeling Transformation".<br>
 <img width="360" height="123" alt="image" src="https://github.com/user-attachments/assets/18f687ba-3e1e-4c4a-b774-eb732a5733c7" />
@@ -51,11 +50,17 @@ Once you're done, run the generation script _.mwe2_.<br>
 Replace the Validator file under src/org.xtext.validation/ with the one provided in xtext/validation/.<br>
 You may have to change the name of the package depending on how you named your Xtext project.<br>
 
-You can now run the Xtext main project as an Eclipse Application. It will open a new empty workspace. Simply make a new project and create your models inside.<br>
-<img width="708" height="290" alt="image" src="https://github.com/user-attachments/assets/832b890c-4992-4455-bdad-5fb5ccdedf95" /><br>
+You can now run the Xtext main project as an Eclipse Application. It will open a new empty workspace. Simply make a new project and edit your models inside.<br>
+<img width="737" height="341" alt="image" src="https://github.com/user-attachments/assets/f6bd0bbf-26c3-40e0-ac3b-8a9b50b25bba" /><br>
 
 Now, to link the Xtext parser, open the _MANIFEST.MF_ in the META-INF folder of your project.<br>
 Under "Dependencies" then "Required Plug-ins", click on Add and import the following dependencies :<br>
 - org.eclipse.xtext
 - com.google.inject
+- your xtext main project
 
+## 5. Running the application
+Complete the execution engine. <br>
+<img width="343" height="258" alt="image" src="https://github.com/user-attachments/assets/1b64606c-e028-49c2-a420-122539b698f5" /><br>
+<img width="434" height="325" alt="image" src="https://github.com/user-attachments/assets/ec391ff3-dac7-4b41-ad0a-3b35be44c653" /><br>
+<img width="672" height="323" alt="image" src="https://github.com/user-attachments/assets/815af7b3-452f-47a2-9362-72f266120fc1" />
