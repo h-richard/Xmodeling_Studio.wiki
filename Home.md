@@ -50,17 +50,34 @@ Once you're done, run the generation script _.mwe2_.<br>
 Replace the Validator file under src/org.xtext.validation/ with the one provided in xtext/validation/.<br>
 You may have to change the name of the package depending on how you named your Xtext project.<br>
 
-You can now run the Xtext main project as an Eclipse Application. It will open a new empty workspace. Simply make a new project and edit your models inside.<br>
-<img width="737" height="341" alt="image" src="https://github.com/user-attachments/assets/f6bd0bbf-26c3-40e0-ac3b-8a9b50b25bba" /><br>
+You can now run the Xtext main project as an Eclipse Application.
+Right-click the project then select Run As > Eclipse Application.
+It will open a new empty workspace. Simply make a new project and edit your models inside.<br>
+<img width="661" height="325" alt="image" src="https://github.com/user-attachments/assets/ff2e5a1e-2e58-4ae7-bfa0-86f3bfacfd66" /><br>
 
 Now, to link the Xtext parser, open the _MANIFEST.MF_ in the META-INF folder of your project.<br>
 Under "Dependencies" then "Required Plug-ins", click on Add and import the following dependencies :<br>
 - org.eclipse.xtext
 - com.google.inject
-- your xtext main project
+- org.apache.log4j
 
-## 5. Running the application
-Complete the execution engine. <br>
+Right-click your main Xtext project (here, _org.xtext.PDL_) and export it as a JAR file.<br>
+Right-click the main project (here, _PDL_) and open BuildPath > Configure Build Path...<br>
+Click on "Classpath" then "Add External JARs" and select the JAR file you just exported earlier.<br>
+<img width="815" height="190" alt="image" src="https://github.com/user-attachments/assets/2b7f17ef-5269-403a-a62d-d63a0b045b85" /><br>
+
+## 5. Completing the code
+Complete the execution engine (only edit your own classes).<br>
+Change "@generated" for "@generated NOT" to prevent your code from being erased whenever you modify the metamodel.<br>
 <img width="343" height="258" alt="image" src="https://github.com/user-attachments/assets/1b64606c-e028-49c2-a420-122539b698f5" /><br>
 <img width="434" height="325" alt="image" src="https://github.com/user-attachments/assets/ec391ff3-dac7-4b41-ad0a-3b35be44c653" /><br>
-<img width="672" height="323" alt="image" src="https://github.com/user-attachments/assets/815af7b3-452f-47a2-9362-72f266120fc1" />
+Write the business code. <br>
+<img width="443" height="232" alt="image" src="https://github.com/user-attachments/assets/4a142b6b-71bd-459a-b65b-6bf25a601041" /><br>
+
+## 6. Running the application
+Finally, create a class with a main function in the _src/_ folder.<br>
+Enter the path of your model. Here, "runtime-EclipseApplication" is the default name of the workspace created when running the Xtext editor.<br>
+Instantiate your business code classes (here ActivityServices) and store them using the _putExtMap()_ method of the Utils class.<br>
+Load the model, then run your application.<br>
+<img width="682" height="318" alt="image" src="https://github.com/user-attachments/assets/63a6efd3-c920-4955-9636-19604763ab9e" />
+
